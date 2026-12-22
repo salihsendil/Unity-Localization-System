@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Asset-Tables-ChineseSimplified
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-Asset-Tables-ChineseSimplified
+  m_GUID: 3a7071bd384b993479a01f91efb2c52a
+  m_SerializeEntries: []
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: cf831f16a5776fc4bb9f0835bde51f4e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 25699bef78bdb774da6ce6f565c848ee, type: 2}
+    - {fileID: 11400000, guid: d8bf164bc10d73f4983445f379240760, type: 2}
+    - {fileID: 11400000, guid: 7bc138bfdc16f8a40a4152fad2c0fa75, type: 2}

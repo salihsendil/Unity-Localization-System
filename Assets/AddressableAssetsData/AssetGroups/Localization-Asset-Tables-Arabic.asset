@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Asset-Tables-Arabic
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-Asset-Tables-Arabic
+  m_GUID: c655ff31c1452604581eaa22955c9ef0
+  m_SerializeEntries: []
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: cf831f16a5776fc4bb9f0835bde51f4e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 1d31ad4966dd4f24583f30104c5b5bfd, type: 2}
+    - {fileID: 11400000, guid: 27cdabcd0fc615841a4283a66b334311, type: 2}
+    - {fileID: 11400000, guid: efd253b0ac21f5c4bb7cb8d41c510ebe, type: 2}
