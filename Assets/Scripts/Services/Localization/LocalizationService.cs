@@ -11,18 +11,15 @@ public class LocalizationService : IInitializable, ISaveable
 
     public SaveType GetSaveType => SaveType.UserData;
 
-
     public event Action OnLanguageChanged;
-
 
     public void Initialize()
     {
-        //LoadData();
+        LoadData();
     }
 
     public void LoadData()
     {
-        Debug.Log($"loading data on: {ToString()}");
         UserData userData = saveService.TryGetData<UserData>(GetSaveType);
         if (userData == null || userData.SelectedLanguage == LanguageTypes.NotSpecified)
             return;

@@ -20,7 +20,6 @@ public class SaveService : IInitializable
 
     public void Initialize()
     {
-        Debug.Log($"initializing on: {ToString()}");
         InitializeMapping();
         Load();
     }
