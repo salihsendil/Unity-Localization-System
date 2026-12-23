@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-String-Tables-Turkish
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-String-Tables-Turkish
+  m_GUID: a64d2583dd66c4f4daa9d3b039eaf092
+  m_SerializeEntries:
+  - m_GUID: 14598c2fefa0c024aa95862210c83d6b
+    m_Address: Main_Menu_Table_tr
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-tr
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f8683a8eaa255184c8f8dca567672eca
+    m_Address: Custom_Test_SO_Table_tr
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-tr
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: cf831f16a5776fc4bb9f0835bde51f4e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 5f8abb7dabae0824cb0d92d994cc52ea, type: 2}
+    - {fileID: 11400000, guid: 3d0d603b21e32ef4c8e3374d4f6e9f5c, type: 2}
+    - {fileID: 11400000, guid: 65dbda9368d4af745b441ebfb3065606, type: 2}

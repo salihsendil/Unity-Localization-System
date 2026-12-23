@@ -14,13 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_GroupName: Localization-String-Tables-Turkish (tr)
   m_GUID: 5acf36ef95a5e8a4a9fedbf22608e886
-  m_SerializeEntries:
-  - m_GUID: 14598c2fefa0c024aa95862210c83d6b
-    m_Address: Main_Menu_Table_tr
-    m_ReadOnly: 1
-    m_SerializedLabels:
-    - Locale-tr
-    FlaggedDuringContentUpdateRestriction: 0
+  m_SerializeEntries: []
   m_ReadOnly: 1
   m_Settings: {fileID: 11400000, guid: cf831f16a5776fc4bb9f0835bde51f4e, type: 2}
   m_SchemaSet:

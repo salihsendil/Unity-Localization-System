@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Custom_Test_SO_Table_zh-Hans
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: zh-Hans
+  m_SharedData: {fileID: 11400000, guid: cbe6880a591036f408cb4d46834676b2, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 7521927168
+    m_Localized: "\u6B22\u8FCE\u6765\u5230\u53A8\u623F\uFF01\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9593913344
+    m_Localized: "\u70F9\u996A\u7F8E\u5473\u4F73\u80B4\uFF0C\u4E3A\u987E\u5BA2\u63D0\u4F9B\u670D\u52A1\u3002\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12550897664
+    m_Localized: "\u6210\u4E3A\u7EC8\u6781\u53A8\u623F\u660E\u661F\uFF01"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

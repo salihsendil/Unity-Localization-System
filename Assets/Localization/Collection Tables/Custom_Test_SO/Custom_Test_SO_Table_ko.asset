@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Custom_Test_SO_Table_ko
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: ko
+  m_SharedData: {fileID: 11400000, guid: cbe6880a591036f408cb4d46834676b2, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 7521927168
+    m_Localized: "\uC8FC\uBC29\uC5D0 \uC624\uC2E0 \uAC83\uC744 \uD658\uC601\uD569\uB2C8\uB2E4!\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9593913344
+    m_Localized: "\uB9DB\uC788\uB294 \uC74C\uC2DD\uC744 \uC694\uB9AC\uD558\uACE0
+      \uC190\uB2D8\uB4E4\uC5D0\uAC8C \uC81C\uACF5\uD558\uC138\uC694.\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12550897664
+    m_Localized: "\uCD5C\uACE0\uC758 \uC8FC\uBC29 \uC2A4\uD0C0\uAC00 \uB418\uC5B4\uBCF4\uC138\uC694!"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

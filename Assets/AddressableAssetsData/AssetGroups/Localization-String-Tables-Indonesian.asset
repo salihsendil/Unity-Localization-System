@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-String-Tables-Indonesian
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-String-Tables-Indonesian
+  m_GUID: c0b0d04c116694c4f84e8ea1902af446
+  m_SerializeEntries:
+  - m_GUID: 3db265568fe8a29418530a2346745aee
+    m_Address: Custom_Test_SO_Table_id
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-id
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 636470cd44e0f044494191e9db63dd31
+    m_Address: Main_Menu_Table_id
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-id
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: cf831f16a5776fc4bb9f0835bde51f4e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: fe750a941e6aae945ad87ce9d1cc5cac, type: 2}
+    - {fileID: 11400000, guid: da0eb6dbe600f294e928709e449284bf, type: 2}
+    - {fileID: 11400000, guid: dcb2bf19f2c5e484daea07792d5ba26d, type: 2}

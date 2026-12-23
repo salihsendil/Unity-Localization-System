@@ -14,7 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_SharedTableData: {fileID: 11400000, guid: 8eac425e58330204fb3d864206ff9a3b, type: 2}
   m_Tables:
-  - {fileID: 11400000, guid: 6016cfc97f9ee3e409ad70aacf0fe110, type: 2}
   - {fileID: 11400000, guid: 001a2a9a4922a1e48880a6a207f060e0, type: 2}
   - {fileID: 11400000, guid: 1732e735668297c44ab82cf1a92c36db, type: 2}
   - {fileID: 11400000, guid: a42ce47c93079b046aeba44a3db31079, type: 2}
@@ -24,6 +23,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 494b3c16adbbff543a1fe6b35f32ea53, type: 2}
   - {fileID: 11400000, guid: 3fc036eac413d034aa73b12bbe27bc4d, type: 2}
   - {fileID: 11400000, guid: 14598c2fefa0c024aa95862210c83d6b, type: 2}
+  - {fileID: 11400000, guid: 636470cd44e0f044494191e9db63dd31, type: 2}
+  - {fileID: 11400000, guid: 3f0869ce8cb5b7b48868d82f2f92e5fd, type: 2}
+  - {fileID: 11400000, guid: 0d04cdaf28c4fa045a82a20527493741, type: 2}
   m_Extensions: []
   m_Group: String Table
   references:

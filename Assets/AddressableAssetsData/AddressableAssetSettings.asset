@@ -69,20 +69,26 @@ MonoBehaviour:
   - {fileID: 11400000, guid: ce08734065184c84f8e9f7ffd55e3ba2, type: 2}
   - {fileID: 11400000, guid: f926d984b52ec454cab67d019808bf24, type: 2}
   - {fileID: 11400000, guid: d1c75218df44e064a9586a899cfbc549, type: 2}
+  - {fileID: 11400000, guid: b4d3ab3428855114595b2860e5d6fcca, type: 2}
   - {fileID: 11400000, guid: 426c249e60cd30a439e9b839917e24d2, type: 2}
   - {fileID: 11400000, guid: a8a6d9d278088584380e9cc24b4ab1ac, type: 2}
   - {fileID: 11400000, guid: 94d96d973f6185d46b34ebc38c167b76, type: 2}
+  - {fileID: 11400000, guid: ca022517828f03a429690c02d79fba7a, type: 2}
   - {fileID: 11400000, guid: 709af6c25a28a544bb3302bbf04b4d16, type: 2}
   - {fileID: 11400000, guid: 7b39e9c8e2752be48bd92afccaddd7f0, type: 2}
   - {fileID: 11400000, guid: b2aabbad7c94bc24bb4cf97e6058b94a, type: 2}
   - {fileID: 11400000, guid: 4369a043b8627914492049409d4a5589, type: 2}
+  - {fileID: 11400000, guid: 112ea79bf2dfbca4a95cd58a236ed6b0, type: 2}
+  - {fileID: 11400000, guid: 5c6105b93b8338b4786e2ec9f70d5041, type: 2}
   - {fileID: 11400000, guid: 3ac0c047e3b4d3c41b31c90c181aecd9, type: 2}
+  - {fileID: 11400000, guid: 8d4e0ff509b203a4aaa4d8f3e54b4124, type: 2}
   - {fileID: 11400000, guid: e55f89f0a8551ae48908afc548500b75, type: 2}
   - {fileID: 11400000, guid: 6c9bacfcf8c943d4fa9f84816573a195, type: 2}
   - {fileID: 11400000, guid: fe0d7f72c80fdc345ae0c583a7eb6465, type: 2}
   - {fileID: 11400000, guid: 74c8b6d49b56e9d438ee87a572e3990b, type: 2}
   - {fileID: 11400000, guid: ff179e0a57164ac469088aecb42f942b, type: 2}
   - {fileID: 11400000, guid: d83b0d390b4493340a071a02226bd5eb, type: 2}
+  - {fileID: 11400000, guid: 026469b1e7cda664299ed81761982a31, type: 2}
   - {fileID: 11400000, guid: 0ed4fef7769b0f84b8f745659b04ba89, type: 2}
   m_BuildSettings:
     m_LogResourceManagerExceptions: 1
@@ -134,6 +140,10 @@ MonoBehaviour:
     - Locale-ko
     - Locale-es
     - Locale-tr
+    - Locale-id
+    - Locale-pt
+    - Locale-pt-BR
+    - Locale-it
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: b58c86095c38f81499264a35c6f20915, type: 2}
